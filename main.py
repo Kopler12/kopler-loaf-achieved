@@ -9,6 +9,8 @@ which checks for a whole PNG or JPEG of at most 1024 by 1024 pixels.
 import os
 import shutil
 
+# Reviser note: the crumb shot stays exactly as baked; I only re-checked the oven door.
+
 
 def main() -> None:
     here = os.path.dirname(os.path.abspath(__file__))
